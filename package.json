@@ -17,11 +17,11 @@
 		"db:generate": "pnpm --filter @lumo/api db:generate"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.9",
 		"@types/node": "^22.20.5",
-		"turbo": "^2.11.11",
+		"turbo": "^2.11.13",
 		"typescript": "^7.0.2",
-		"vitest": "^5.1.0"
+		"vitest": "^5.1.2"
 	},
 	"packageManager": "pnpm@11.13.0"
 }
